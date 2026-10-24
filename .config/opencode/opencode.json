@@ -1,6 +1,10 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugin": ["@dietrichgebert/ponytail"],
+  "model": "opencode-go/muse-spark-1.3-contributor",
+  "plugins": [
+    "@dietrichgebert/ponytail",
+    "opencode-learnloop"
+  ],
   "provider": {
     "vllm-local": {
       "npm": "@ai-sdk/openai-compatible",
